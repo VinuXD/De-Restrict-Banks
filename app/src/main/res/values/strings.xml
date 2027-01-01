@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">De-Restrict Banks</string>
+    <string name="app_subtitle">Guided keyboard &amp; accessibility toggle for banking apps</string>
+    <string name="pick_banking_app">Select Banking App</string>
+    <string name="select_app_prompt">No banking app selected yet.</string>
+    <string name="change_app">Change</string>
+    <string name="choose_app">Choose Banking App</string>
+    <string name="filter_upi">UPI Apps</string>
+    <string name="filter_all">All Apps</string>
+    <string name="search_apps_hint">Search apps by name or package…</string>
+    <string name="no_apps_found">No matching apps found.</string>
+    <string name="status_section_title">Current Device Settings</string>
+    <string name="keyboard_label">Default Keyboard</string>
+    <string name="accessibility_label">Third-Party Accessibility Services</string>
+    <string name="btn_start_banking">Open Banking App (Guided)</string>
+    <string name="btn_open_keyboard_settings">Keyboard Settings</string>
+    <string name="btn_open_keyboard_picker">Keyboard Picker</string>
+    <string name="btn_open_accessibility_settings">Accessibility Settings</string>
+    <string name="btn_restore_settings">Restore Previous Settings</string>
+    <string name="btn_clear_snapshot">Dismiss Saved Snapshot</string>
+    <string name="btn_launch_now">Open Banking App Now</string>
+    <string name="restore_section_title">Saved Settings to Restore</string>
+    <string name="android_limitation_note">Note: Android blocks normal apps from silently switching keyboards or turning off Accessibility Services without root, Shizuku, or ADB. This app remembers your previous setup, takes you straight to the right Settings pages, auto-advances when you press Back, and opens your banking app automatically.</string>
+</resources>
