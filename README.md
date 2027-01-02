@@ -16,25 +16,25 @@
 
 ---
 
-Many banking and UPI apps refuse to launch when a third-party keyboard or an Accessibility Service is active. **De-Restrict Banks** eliminates the manual back-and-forth through Android Settings by saving your current setup, guiding you straight to the exact Settings screens to toggle them off, launching your banking app automatically, and restoring your previous setup once you're done.
+Many banking and UPI apps refuse to launch when a third-party keyboard or an Accessibility Service is active. **De-Restrict Banks** saves your current setup, guides you straight to the relevant Android system Settings screens so you can manually toggle them off, launches your banking app, and guides you back to restoring your previous setup once you're done.
 
 ## Features
 
 - **Smart App Picker** — Filters installed **UPI / banking apps** automatically, with a full searchable list of all installed apps by name or package ID.
-- **Guided Launch Flow** — Snapshots your active keyboard and enabled Accessibility Services, opens the exact Settings pages you need, and auto-advances when you press Back.
-- **One-Tap Restore** — Remembers your previous configuration (e.g., third-party keyboard and specific accessibility services) and guides you right back to re-enabling them.
+- **Guided Launch Flow** — Snapshots your active keyboard and enabled Accessibility Services, opens the relevant Android system Settings pages so you can manually turn them off, and auto-advances when you press Back.
+- **Guided Restore** — Remembers your previous configuration (e.g., third-party keyboard and specific Accessibility Services) and guides you back to the system Settings screens to manually re-enable them.
 - **Direct Launch Option** — Already cleared? Tap *Open Banking App Now* to jump straight in.
-- **Zero Special Privileges** — Works on stock Android without Root, Shizuku, or ADB.
+- **No Root or Special Privileges** — Does not silently change keyboard or Accessibility Service settings. Works on stock Android without Root, Shizuku, or ADB.
 
 ## How It Works
 
-Because Android blocks regular apps from silently changing keyboards or disabling Accessibility Services without elevated privileges, De-Restrict Banks uses a fast, guided loop:
+Because Android blocks regular apps from silently changing keyboards or disabling Accessibility Services without elevated privileges, De-Restrict Banks never modifies these settings automatically. Instead, it uses a guided manual loop:
 
 1. **Select** your banking or UPI app from the picker.
 2. **Start Guided Launch** — De-Restrict Banks saves a snapshot of your current keyboard and active third-party Accessibility Services.
-3. **Disable** flagged items when prompted by the on-screen toast, then press **Back**. The app automatically moves to the next required step.
+3. **Disable manually** — When prompted by the on-screen toast, manually switch off flagged items in Android system Settings, then press **Back**. The app automatically moves to the next required step.
 4. **Use your banking app** — Once cleared, your banking app opens automatically.
-5. **Restore** — Return to De-Restrict Banks when you're finished and tap **Restore Previous Settings** to revert everything in seconds.
+5. **Restore manually** — Return to De-Restrict Banks when you're finished, tap **Restore Previous Settings**, and manually re-enable your saved keyboard and Accessibility Services when prompted.
 
 ## Screenshots
 
@@ -58,10 +58,10 @@ De-Restrict Banks is designed to be minimal and strictly offline:
 | :---: |
 | <img src="assets/app-info.png" width="240" alt="App Info showing zero permissions and zero data usage" /> |
 
-- **No permissions requested** — No Accessibility access, no Overlay permission, no Storage access.
-- **No network access** — `0 B` mobile/Wi-Fi data used. Nothing ever leaves your device.
-- **No background drain** — `0%` battery usage in the background.
-- **Lightweight** — Under `6 MB` installed.
+- **No permissions requested** — No Accessibility access, no Overlay permission, no Storage access (as shown in Android App Info).
+- **No mobile data used** — `0 B` recorded in Android App Info.
+- **No background drain** — `0%` battery usage recorded since last full charge.
+- **Lightweight** — `5.82 MB` installed.
 
 ## Installation
 
